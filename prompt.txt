@@ -1,0 +1,7 @@
+Build a free make.fun micro entry for u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b ("Your Phone at 3%: A One-Line Comedy Contest", $2/top10, gate entry.txt UTF-8 1-140 chars, one funny English sentence spoken by a phone at 3% battery). Bos blanket authorization 20 Dec 2026 covers processing/testing/pushing/submitting flagged free kits without asking; paid steps forbidden.
+
+Winner pattern: specific concrete setup + absurd escalation + twist in final words, dense and unique; avoid charger-love/last-will cliches already in submission titles.
+Title: Pick One, I Die Multitasking
+Entry exact (123 chars): 3% left, so pick one: boarding pass, breakup text, or flashlight. I refuse to die multitasking for a man with 47 tabs open.
+
+main.py pure stdlib, written twice with a real revision, writes entry.txt to MAKEFUN_OUTPUT_DIR or OUTPUT_DIR or /output, guard 1 line 1-140 chars. README 3 badges repo-specific exact -r1 link-wrapped to bounty page, verified HTTP 200. LICENSE first line SPDX-License-Identifier: MIT. owner.json exact wallet. Standalone .git, kit in sibling -kitfiles/. Test from /tmp cwd. Push GitHub public, verify via gh api contents. Bundle usage non-zero, submit Node 22, claim chmod 600 never printed.
