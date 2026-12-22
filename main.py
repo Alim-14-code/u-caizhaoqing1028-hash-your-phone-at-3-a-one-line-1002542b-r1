@@ -2,6 +2,7 @@
 
 Pure stdlib. The line is a single standalone English sentence under the
 140-character limit: a forced choice, then a refusal with a twist.
+The 47-tabs detail is the punchline, so it lands last.
 """
 
 import os
